@@ -1,0 +1,94 @@
+{
+  "boxes": "Boxes",
+  "custom": "Custom sizes",
+  "craft": "Craftsmanship",
+  "menu": "Menu +",
+  "close": "Close ×",
+  "order": "Order now",
+  "other": "العربية",
+  "title": "Built slat by slat",
+  "scroll": "Scroll to build the box",
+  "lines": [
+    "Barrada Box",
+    "Cylinder Box",
+    "Container Box",
+    "Storage Box",
+    "Flower Box"
+  ],
+  "hero": {
+    "title": "Made to belong at your home.",
+    "out": "Outside",
+    "in": "Inside",
+    "hintOut": "Tap a box to look closer",
+    "hintIn": "Tap a cabinet to see its name",
+    "note": "Illustrative",
+    "outItems": [
+      "Low cabinet",
+      "Tall cabinet",
+      "Water cooler cabinet",
+      "Bin box",
+      "Double bin box"
+    ],
+    "inItems": [
+      "Tall cabinet",
+      "Water cooler cabinet",
+      "Low cabinet"
+    ]
+  },
+  "cats": {
+    "title": "Find your box",
+    "sub": "Five ways to keep the outside of your home tidy.",
+    "explore": "Explore",
+    "desc": [
+      "A water cooler station with room for spare bottles.",
+      "Encloses gas cylinders behind closed doors.",
+      "Hides large waste bins from the street.",
+      "Shelves for shoes, towels and tools.",
+      "Frames your entrance with plants and flowers."
+    ]
+  },
+  "ba": {
+    "title": "See the difference",
+    "sub": "Drag to close the cover over the water meter and pipes.",
+    "before": "Open",
+    "after": "Closed"
+  },
+  "shop": {
+    "title": "Shop our boxes",
+    "note": "Photos show the sample finish. Choose your colour below each box.",
+    "colour": "Colour",
+    "colours": [
+      "Dark brown",
+      "Grey",
+      "Black"
+    ],
+    "names": [
+      "Upgraded Bin Box – Single",
+      "Upgraded Bin Box – Double",
+      "Water Cooler Box",
+      "Cylinder Box – Compact",
+      "Cylinder Box – Wide",
+      "Storage Cabinet"
+    ],
+    "add": "Add to cart",
+    "ask": "Price on request",
+    "cart": "Cart",
+    "close": "Close",
+    "empty": "Your cart is empty.",
+    "order": "Order on woodboxkw.com",
+    "less": "Remove one",
+    "more": "Add one",
+    "total": "Total",
+    "unpriced": "The total does not include items priced on request.",
+    "all": "All",
+    "filters": [
+      "Waste bins",
+      "Drinking water",
+      "Gas cylinders",
+      "Storage"
+    ],
+    "sort": "Price: low to high",
+    "quick": "Quick view",
+    "finder": "What do you want to tidy away?"
+  }
+}
