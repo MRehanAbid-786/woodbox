@@ -1,3 +1,29 @@
-{"name":"woodbox-web","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},
-"dependencies":{"server-only":"^0.0.1","next":"^15.5.0","react":"^19.1.0","react-dom":"^19.1.0"},
-"devDependencies":{"typescript":"^5.9.0","@types/node":"^22.0.0","@types/react":"^19.1.0","@types/react-dom":"^19.1.0","tailwindcss":"^4.1.0","@tailwindcss/postcss":"^4.1.0"}}
+{
+  "name": "woodbox-web",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.21.2",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.177.0"
+  }
+}
