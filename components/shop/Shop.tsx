@@ -26,6 +26,16 @@ function Logo({ name, img }: { name: string; img: string }) {
 }
 const Pay = () => <ul className="pays">{PAY.map((p) => <li key={p.name}><Logo {...p} /></li>)}</ul>;
 
+// Written from the product photos. Check them against the real products.
+const ABOUT: Record<string, { en: string; ar: string }> = {
+  "bin-single": { en: "Keeps one waste bin out of sight. Upright slats and a black frame give the front of your home a neat, finished look.", ar: "يخفي حاوية نفايات واحدة، بشرائح طولية وإطار أسود يمنحان واجهة منزلك مظهرًا مرتبًا." },
+  "bin-double": { en: "Room for two waste bins behind two front doors, with the same slatted finish and black frame.", ar: "يتسع لحاويتين خلف بابين أماميين، بنفس تشطيب الشرائح والإطار الأسود." },
+  cooler: { en: "A tall cabinet around your water cooler, with an open niche for the taps and basin. Made for entrances and outside walls.", ar: "خزانة طويلة لبرادة الماء مع فتحة للصنابير والحوض، مناسبة للمداخل والجدران الخارجية." },
+  "gas-low": { en: "A compact unit on wheels with mesh openings for air, so it can be moved when you need to reach behind it.", ar: "وحدة صغيرة على عجلات بفتحات شبكية للتهوية، يسهل تحريكها عند الحاجة." },
+  "gas-wide": { en: "A wider unit on wheels with two front doors and a flat top.", ar: "وحدة عريضة على عجلات ببابين أماميين وسطح مستوٍ." },
+  storage: { en: "A tall two-door cabinet for tools, shoes and outdoor items you want kept tidy.", ar: "خزانة طويلة ببابين للأدوات والأحذية وأغراض الخارج." },
+};
+
 export function ProductView({ locale, t, id }: Props & { id: string }) {
   const x = TEXT[locale], i = ITEMS.findIndex((p) => p.id === id);
   const [c, setC] = useState(0), [q, setQ] = useState(1), [shot, setShot] = useState(id);
@@ -47,6 +57,7 @@ export function ProductView({ locale, t, id }: Props & { id: string }) {
         <div className="info">
           <h1>{t.names[i]}</h1>
           <p className="price">{price === null ? t.ask : kd(price)}</p>
+          <p className="about">{ABOUT[id]?.[locale]}</p>
           <div className="row" role="group" aria-label={t.colour}>
             {COLOURS.map((hex, n) => <button key={hex} className="chip" aria-pressed={c === n} onClick={() => setC(n)}><b style={{ background: hex }} />{t.colours[n]}</button>)}
           </div>
